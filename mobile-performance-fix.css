@@ -1,0 +1,40 @@
+
+@media (max-width: 900px) {
+  .glass-card,
+  .header,
+  .cart-sidebar,
+  .modal-content,
+  .modal-overlay {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .hero-bg-glow,
+  .cta-banner-glow,
+  .whoweare-bg-glow,
+  .whoweare-bg-glow2 {
+    animation: none !important;
+    filter: blur(
+      30px)
+  }
+
+  .hero-particles,
+  .hologram-effect {
+    display: none !important;
+  }
+
+  .product-card:hover,
+  .glass-card:hover,
+  .feature-card:hover,
+  .stat-item:hover,
+  .team-card:hover,
+  .testimonial-card:hover,
+  .whoweare-card:hover {
+    transform: none !important;
+  }
+}
+@media (hover: none) and (pointer: coarse) {
+  .product-card:hover {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+}
